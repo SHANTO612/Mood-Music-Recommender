@@ -1,0 +1,10 @@
+streamlit
+easyocr
+Pillow
+langchain
+langchain-huggingface
+huggingface_hub
+ytmusicapi
+python-dotenv
+langchain-core
+textblob
